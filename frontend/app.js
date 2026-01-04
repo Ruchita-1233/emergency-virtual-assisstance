@@ -91,7 +91,7 @@ async function login(event) {
 
     localStorage.setItem("authToken", res.token);
     alert("Login successful!");
-    window.location.href = "dashboard.html";
+    window.location.href = "index.html";
 
   } catch (error) {
     alert("Login failed: " + error.message);
